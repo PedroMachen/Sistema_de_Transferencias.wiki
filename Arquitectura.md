@@ -1,3 +1,4 @@
+
 Arquitectura monolítica:
 Este tipo de arquitectura fue seleccionada para la elaboración del proyecto, una vez leído y analizado el documento de especificaciones, esto debido a sus principales características:
 Los programas son fáciles de desarrollar.
