@@ -1,0 +1,1 @@
+Al momento de estar en la página principal donde se realizan las transacciones, si se sale de dicha página tendrá que volver a iniciar sesión para poder volver a acceder y se borraran las cookies para no guardar información de lo que se realizó en la pagina.
